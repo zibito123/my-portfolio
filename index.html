@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Work Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" aria-labelledby="page-title">
+      <section class="calculator" aria-label="Physics work calculator">
+        <div class="intro">
+          <p class="eyebrow">Physics tool</p>
+          <h1 id="page-title">Work Calculator</h1>
+          <p>Calculate mechanical work from force, displacement, and angle.</p>
+        </div>
+
+        <form id="work-form" class="form">
+          <label>
+            <span>Force</span>
+            <div class="input-row">
+              <input id="force" type="number" min="0" step="any" value="50" required>
+              <span>N</span>
+            </div>
+          </label>
+
+          <label>
+            <span>Distance</span>
+            <div class="input-row">
+              <input id="distance" type="number" min="0" step="any" value="12" required>
+              <span>m</span>
+            </div>
+          </label>
+
+          <label>
+            <span>Angle</span>
+            <div class="input-row">
+              <input id="angle" type="number" step="any" value="0" required>
+              <span>deg</span>
+            </div>
+          </label>
+
+          <button type="submit">Calculate</button>
+        </form>
+
+        <output id="result" class="result" for="force distance angle">
+          <span>Work</span>
+          <strong>600 J</strong>
+          <small>W = 50 N x 12 m x cos(0 deg)</small>
+        </output>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
